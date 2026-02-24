@@ -1,0 +1,25 @@
+Here is a clear comparison table summarizing each component's **involvement in atherosclerosis** and whether it is a **main cause** of atherosclerosis **when not excessive** (i.e., at physiological/normal levels).
+
+The assessment follows mainstream scientific consensus (genetic studies, Mendelian randomization, large RCTs, and guidelines up to 2025–2026).
+
+| Component              | Involvement in Atherosclerosis (when not excessive)                                      | Main Cause of Atherosclerosis when not excessive? | Explanation / Key Evidence Notes                                                                 |
+|-----------------------|------------------------------------------------------------------------------------------|---------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| **Cholesterol**       | Essential for cell membranes & hormones; excess retention/oxidation in artery wall leads to foam cells & plaque. | **No** (essential at normal levels)              | Physiological levels are required; only becomes causal when chronically elevated or retained/oxidized in the vessel wall. |
+| **HDL**               | Reverse cholesterol transport (RCT); removes cholesterol from artery wall; anti-inflammatory, antioxidant, endothelial protection. | **No** (protective)                               | Protective at all physiological levels; higher levels generally better; dysfunctional HDL can lose benefit. |
+| **LDL**               | Retained in subendothelium → oxidation → foam cell formation → plaque initiation & growth. | **Yes** (main cause even at normal levels)       | Causal even at “normal” levels in genetically susceptible individuals (Mendelian randomization); lowering below current “normal” reduces events. |
+| **VLDL**              | Triglyceride-rich; remnants retained → oxidation & inflammation; precursor to small dense LDL. | **No** (contributory, mainly via remnants)       | Normal VLDL not directly causal; risk mainly from remnants & associated small dense LDL when TG elevated. |
+| **ApoB-100**          | Structural protein of all atherogenic particles (VLDL, IDL, LDL, Lp(a)); one ApoB per particle → marker & mediator of retention. | **Yes** (main cause even at normal levels)       | Each ApoB particle = one atherogenic unit; causal at physiological levels in susceptible people; ApoB better predictor than LDL-C. |
+| **ApoA-I**            | Main HDL protein; activates LCAT, drives cholesterol efflux, anti-inflammatory & antioxidant. | **No** (strongly protective)                     | Protective at all normal levels; low ApoA-I causal for higher risk; infusions reduce plaque.     |
+| **ApoA-II**           | Modulates HDL remodeling & LCAT activity; role in HDL maturation & lipid metabolism.     | **No** (mixed / weakly pro-atherogenic in excess) | Controversial; some animal data suggest pro-atherogenic when overexpressed; human data mostly neutral. |
+| **Triglycerides**     | Not directly deposited in plaque; high levels → remnant particles, small dense LDL, endothelial dysfunction & inflammation. | **No** (contributory when elevated)              | Physiological levels not causal; risk mainly from elevated TG → remnants & metabolic effects.    |
+| **Cholesteryl esters** | Main lipid core of LDL/VLDL/HDL; accumulate in plaque necrotic core after ester hydrolysis. | **Yes** (main cause when retained in excess)     | Essential for lipoprotein structure; becomes causal when esterified cholesterol accumulates in arterial wall. |
+| **Phospholipids**     | Structural surface layer of lipoproteins; native PL stabilize particles; **oxidized phospholipids (OxPL)** highly pro-inflammatory & atherogenic. | **No** (native PL neutral/structural)<br>**Yes** (OxPL causal) | Native phospholipids not causal; oxidized forms (OxPL on ApoB particles) are strongly causal drivers of endothelial activation & monocyte recruitment. |
+
+### Quick Summary
+- **Main causes even when not excessive** (causal at physiological levels in susceptible individuals):  
+  LDL, ApoB-100, Cholesteryl esters (when retained), Oxidized phospholipids.
+- **Protective / anti-atherogenic**: HDL, ApoA-I.
+- **Contributory or context-dependent**: VLDL (via remnants), Triglycerides (when elevated), ApoA-II (mixed), native Phospholipids (neutral).
+- **Not causal at normal levels**: Pure cholesterol (essential molecule), native phospholipids.
+
+Atherosclerosis is primarily driven by **retention and modification of ApoB-containing lipoproteins** (especially LDL) in the arterial wall, while HDL/ApoA-I actively remove cholesterol and suppress inflammation. Let me know if you'd like references, a visual pathway diagram description, or further clarification on any row! 🫀
